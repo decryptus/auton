@@ -37,6 +37,7 @@ jobs:
           name: textual-candidate-captures
           path: ${{ runner.temp }}/textual-captures
           if-no-files-found: error
+          retention-days: 14
 
   tests:
     runs-on: ubuntu-latest
@@ -80,6 +81,7 @@ jobs:
           name: tui-captures
           path: docs/images/tui-*.png
           if-no-files-found: error
+          retention-days: 14
   docker:
     runs-on: ubuntu-latest
     timeout-minutes: 20
@@ -129,6 +131,7 @@ jobs:
           name: web-console-captures
           path: docs/screenshots/web-*.png
           if-no-files-found: warn
+          retention-days: 14
 
   docs:
     runs-on: ubuntu-latest
