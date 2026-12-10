@@ -115,13 +115,14 @@ HTTP, CLI and web access share the same identity and retained job history.
 
 ## Runtime and reliability notes
 
-Auton 1.0 targets Linux/Unix with Python **3.10–3.13**. Python 2 support is
+Auton targets Linux/Unix with Python **3.10–3.13**. Python 2 support is
 removed. Python 3.13 uses `legacycrypt` and HTTPdis's `legacy-cgi` compatibility
 dependency. Python 3.12+ installs `pyasyncore`. Newer Python versions remain outside
 the tested support range.
 
-The Docker image now installs **this checkout**, runs as the `auton` user, and
-Compose publishes port 8666 on **127.0.0.1 only**. The quickstart uses required
+The Docker image installs the `autond` wheel built from **this checkout**, without
+repository sources or tests. It runs as the `auton` user, and Compose publishes
+port 8666 on **127.0.0.1 only**. The quickstart uses required
 SQLite authentication and endpoint permissions. Existing Basic configurations
 remain supported; use HTTPS before exposing either authentication mode remotely.
 The handler keeps each authenticated identity local to its request.
