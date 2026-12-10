@@ -61,7 +61,7 @@ rejecting a trailing newline.
 
 ## Build verification
 
-Auton 1.3.x supports Python 3.10–3.13. CI compares wheel bytes from two separate
+Auton supports Python 3.10–3.13. CI compares wheel bytes from two separate
 build directories with the same source, tool versions and `SOURCE_DATE_EPOCH`.
 This checks reproducibility within that environment; it does not claim identical
 artifacts across arbitrary operating systems or dependency versions.

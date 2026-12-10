@@ -1,7 +1,7 @@
 # Auton Roadmap
 
 Status: active product roadmap  
-Updated: 2026-11-25
+Updated: 2026-12-10
 
 The 1.0–1.5 feature baseline is delivered. Version 2.0.2 is a [packaging-only release](docs/release-2.0.2.md). Version 2.0.1 requires [Sonicprobe 0.3.66 for outgoing mail headers](docs/release-2.0.1.md). Version 2.0.0 [requires authentication and explicit client-input permissions by default](docs/release-2.0.0.md). Version 1.3.7 adds an [offline migration check](docs/release-1.3.7.md). Version 1.3.6 adds [2.0 migration warnings](docs/release-1.3.6.md). Version 1.3.5 adds a [request body read deadline](docs/release-1.3.5.md). Version 1.3.4 adds [daemon and HTTP hardening](docs/release-1.3.4.md). Version 1.3.3 includes the bounded
 OIDC exchange fix from 1.3.2, shared terminal primitives and corrected executable
@@ -425,9 +425,9 @@ or transactional durability. Real terminal captures are included in the README.
   explicit interrupted/uncertain recovery without replay, independent of authentication;
 - Implemented: reproducible wheel checks in the same build environment;
 - Python 3.10–3.13 are covered by CI; newer interpreters need separate qualification;
-- strengthen HTTPS/auth deployment guidance;
-- add integration tests for multi-daemon aggregation;
-- add integration tests for explicit multi-target operations;
+- Implemented: HTTPS/auth deployment guidance (see the 1.0 gate below);
+- Implemented: integration tests for two-daemon aggregation and explicit
+  multi-target operations against authenticated daemons (`tests/test_http_integration.py`);
 - preserve process-group cleanup and output limits;
 - keep ACL checks both at admission and execution.
 
