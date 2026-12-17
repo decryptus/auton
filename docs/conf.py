@@ -161,7 +161,7 @@ man_pages = [
 #  dir menu entry, description, category)
 texinfo_documents = [
     (master_doc, 'auton', u'auton Documentation',
-     author, 'auton', 'One line description of project.',
+     author, 'auton', 'Lightweight remote job execution over HTTP: run configured commands and track results.',
      'Miscellaneous'),
 ]
 
