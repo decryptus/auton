@@ -1,5 +1,5 @@
 dwho>=0.3.61
-httpdis>=0.7.1
+httpdis>=0.8.1
 pycurl
 python-dotenv
 PyYAML>=3.10
