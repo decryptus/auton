@@ -996,7 +996,7 @@ All endpoint components are prepared before endpoint instances are initialized.
 
 New installations can use persistent SQLite authentication. Install
 `autond[auth]==2.0.2`, or use the Docker image, which includes the authentication
-extra. HTTPdis >= 0.7.1 and Sonicprobe >= 0.3.66 provide the shared
+extra. HTTPdis >= 0.8.1 and Sonicprobe >= 0.3.68 provide the shared
 Argon2, token and SQLite implementations.
 
 ```yaml
