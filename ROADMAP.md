@@ -1,7 +1,7 @@
 # Auton Roadmap
 
 Status: active product roadmap  
-Updated: 2026-12-10
+Updated: 2026-12-24
 
 The 1.0–1.5 feature baseline is delivered. Version 2.0.2 is a [packaging-only release](docs/release-2.0.2.md). Version 2.0.1 requires [Sonicprobe 0.3.66 for outgoing mail headers](docs/release-2.0.1.md). Version 2.0.0 [requires authentication and explicit client-input permissions by default](docs/release-2.0.0.md). Version 1.3.7 adds an [offline migration check](docs/release-1.3.7.md). Version 1.3.6 adds [2.0 migration warnings](docs/release-1.3.6.md). Version 1.3.5 adds a [request body read deadline](docs/release-1.3.5.md). Version 1.3.4 adds [daemon and HTTP hardening](docs/release-1.3.4.md). Version 1.3.3 includes the bounded
 OIDC exchange fix from 1.3.2, shared terminal primitives and corrected executable
@@ -539,6 +539,11 @@ Before a future major stable release:
 - keep transport, application logic and presentation separated.
 
 ## Current priorities
+
+Development checkpoint, 24 December 2026: `master` raises the minimum shared
+libraries to Sonicprobe 0.3.68 (#118) and HTTPdis 0.8.1 (#121). These dependency
+floors are **not yet published**: 2.0.2 remains the latest release on PyPI,
+Docker Hub and auton.run, and no new release or deployment is implied.
 
 Packaging checkpoint, 25 November 2026: **2.0.2 is published** (PyPI `auton`/`autond`,
 Docker Hub `decryptus/auton:2.0.2`, GitHub release `v2.0.2`). The image is built
