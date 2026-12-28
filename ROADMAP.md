@@ -634,3 +634,13 @@ versioned artifacts; registry and deployed metadata establish delivery.
 ## Multi-user job admission
 
 Isolate job identifiers and active-job quotas by principal. See the [compatibility and upgrade notes](docs/release-2.0.0rc4.md).
+
+## Tenant service accounts · planned 27 December 2026
+
+Build on scoped bearer tokens, per-principal job history and optional JSONL journals. Bind run authority to the selected endpoint and allowed input policy. Separate run, result access and cancellation. Keep job deduplication effective across credential rotation. Never log command arguments.
+
+Provision a distinct service identity per tenant, restricted to approved sites or to one instance on standalone installations. An administrator grants and revokes individual operations. A chat request alone does not establish the initiating user's identity.
+
+Verify the calling workload and issue a short-lived credential bound to the requested operation and target. Enforce permissions on the server across API, CLI and Textual where supported. Test cross-tenant denial, expiration, revocation and replay against isolated fixtures.
+
+Record UTC time, service identity, verified initiator when available, tenant, target, operation, request ID and outcome including denials. Exclude credentials and payloads. Reconcile uncertain results before retrying.
