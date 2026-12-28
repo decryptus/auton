@@ -424,7 +424,7 @@ or transactional durability. Real terminal captures are included in the README.
 - Implemented: optional local SQLite job snapshots, terminal output restoration,
   explicit interrupted/uncertain recovery without replay, independent of authentication;
 - Implemented: reproducible wheel checks in the same build environment;
-- Python 3.10–3.13 are covered by CI; newer interpreters need separate qualification;
+- Python 3.11–3.14 are covered by CI; newer interpreters need separate qualification;
 - Implemented: HTTPS/auth deployment guidance (see the 1.0 gate below);
 - Implemented: integration tests for two-daemon aggregation and explicit
   multi-target operations against authenticated daemons (`tests/test_http_integration.py`);
