@@ -1,4 +1,4 @@
-dwho>=0.3.63
+dwho>=0.3.71
 python-dotenv
 sonicprobe>=0.3.68
 requests>=2.0
