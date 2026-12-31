@@ -61,7 +61,7 @@ python -m pip install 'auton=={{version}}'
 python -m pip install 'auton[textual]=={{version}}'
 ```
 
-Python 3.10–3.13 are supported. Job acceptance is distinct from completion;
+Python 3.11–3.14 are supported. Job acceptance is distinct from completion;
 losing the connection does not prove that an external command stopped.
 
 Auton is free software under the GNU GPL. See the

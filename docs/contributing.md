@@ -18,7 +18,7 @@ AUTON_PACKAGE=auton python -m pip wheel --no-deps . -w dist/client
 ```
 
 The test suite includes real subprocesses and an HTTP client/server integration
-with authentication. CI runs Python 3.10, 3.11, 3.12 and 3.13 and builds the Docker image.
+with authentication. CI runs Python 3.11, 3.12, 3.13 and 3.14 and builds the Docker image.
 Docker builds track the checkout's code; dependencies and the base image are not
 fully locked, so builds are not yet bit-for-bit reproducible.
 
@@ -61,7 +61,7 @@ rejecting a trailing newline.
 
 ## Build verification
 
-Auton supports Python 3.10–3.13. CI compares wheel bytes from two separate
+Auton supports Python 3.11–3.14. CI compares wheel bytes from two separate
 build directories with the same source, tool versions and `SOURCE_DATE_EPOCH`.
 This checks reproducibility within that environment; it does not claim identical
 artifacts across arbitrary operating systems or dependency versions.

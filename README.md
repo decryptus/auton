@@ -98,7 +98,7 @@ A successful greeting has `status: complete`, `return_code: 0` and
 successful execution. If submission times out, inspect the same job ID before
 considering another submission.
 
-For the CLI, install the client in a Python 3.10–3.13 virtual environment and run
+For the CLI, install the client in a Python 3.11–3.14 virtual environment and run
 another greeting using that same token:
 
 ```sh
@@ -115,8 +115,8 @@ HTTP, CLI and web access share the same identity and retained job history.
 
 ## Runtime and reliability notes
 
-Auton targets Linux/Unix with Python **3.10–3.13**. Python 2 support is
-removed. Python 3.13 uses `legacycrypt` and HTTPdis's `legacy-cgi` compatibility
+Auton targets Linux/Unix with Python **3.11–3.14**. Python 2 support is
+removed. Python 3.13+ uses `legacycrypt` and HTTPdis's `legacy-cgi` compatibility
 dependency. Python 3.12+ installs `pyasyncore`. Newer Python versions remain outside
 the tested support range.
 
@@ -1207,7 +1207,7 @@ Make the file readable by the daemon account and inaccessible to unrelated users
 do not commit it. Credential files are loaded at startup: restart the daemon after
 rotation or revocation. Bcrypt verification is tested on the supported Linux/Python
 matrix. Historical SHA-1 entries remain readable for migration, but new credentials
-must use bcrypt. Python 3.10–3.13 are exercised by the supported CI matrix.
+must use bcrypt. Python 3.11–3.14 are exercised by the supported CI matrix.
 
 Use HTTPS for remote access, normally through a reverse proxy with the daemon
 bound to loopback or an isolated private interface. Basic authentication does not
